@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+collect_files.js
+package-lock.json
+.env
+db/*.db
+db/*.sqlite
+dist
+build
+.next
+.cache
+.goose
